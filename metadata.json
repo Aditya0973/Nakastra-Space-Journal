@@ -1,0 +1,6 @@
+{
+  "name": "Nakastra Space Journal",
+  "description": "An interactive, elegant celestial memory-keeping vault and cosmic reflection journal with orbital statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

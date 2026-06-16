@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.25; }
+  50% { opacity: 1; }
+}
+
+@keyframes orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-twinkle {
+  animation: twinkle 4s ease-in-out infinite;
+}
+
+.animate-orbit-slow {
+  animation: orbit 40s linear infinite;
+}
+
+.animate-spin-slow {
+  animation: orbit 15s linear infinite;
+}
+
+.animate-spin-very-slow {
+  animation: orbit 45s linear infinite;
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Glow styles for premium cosmic colors */
+.glow-blue {
+  box-shadow: 0 0 12px rgba(59, 130, 246, 0.35);
+}
+.glow-amber {
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.35);
+}
+.glow-indigo {
+  box-shadow: 0 0 12px rgba(99, 102, 241, 0.35);
+}
+.glow-emerald {
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.35);
+}
+.glow-pink {
+  box-shadow: 0 0 12px rgba(236, 72, 153, 0.35);
+}
+.glow-red {
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.35);
+}
+.glow-teal {
+  box-shadow: 0 0 12px rgba(20, 184, 166, 0.35);
+}
+.glow-purple {
+  box-shadow: 0 0 12px rgba(168, 85, 247, 0.35);
+}
+
+/* Scrollbar customized for cosmic elegance */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(2, 2, 4, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+@keyframes galaxy-flow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.galaxy-text {
+  background: linear-gradient(
+    120deg,
+    #e0e7ff,
+    #a5b4fc,
+    #818cf8,
+    #93c5fd,
+    #c084fc,
+    #fde047,
+    #e0e7ff
+  );
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: galaxy-flow 8s ease infinite;
+}
+
+@keyframes fire-pop {
+  0%, 100% { transform: scale(1); filter: drop-shadow(0 0 0px rgba(245, 158, 11, 0)); }
+  50% { transform: scale(1.22); filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.6)); }
+}
+
+.animate-fire-pop {
+  animation: fire-pop 1.5s ease-in-out infinite;
+  display: inline-block;
+}
+
+@keyframes spin-back-and-forth {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(180deg); }
+}
+
+.animate-spin-back-and-forth {
+  animation: spin-back-and-forth 4s ease-in-out infinite;
+  display: inline-block;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(2, 2, 4, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
